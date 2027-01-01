@@ -1,3 +1,5 @@
+<img width="480" height="320" alt="HomesteadGlow_ModDB_480x320" src="https://github.com/user-attachments/assets/39fcaace-8ab2-4f3f-827b-460d3bc267b8" />
+
 # HomesteadGlow — Decorative Lights
 
 Customizable animated decorative lights for Vintage Story.

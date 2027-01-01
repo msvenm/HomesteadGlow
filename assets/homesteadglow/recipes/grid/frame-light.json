@@ -1,0 +1,24 @@
+{
+  "ingredientPattern": "FG_,_RF",
+  "width": 3,
+  "height": 2,
+  "ingredients": {
+    "F": {
+      "type": "item",
+      "code": "game:flaxfibers"
+    },
+    "R": {
+      "type": "item",
+      "code": "game:resin"
+    },
+    "G": {
+      "type": "item",
+      "code": "game:drygrass"
+    }
+  },
+  "output": {
+    "type": "item",
+    "code": "homesteadglow:framelight",
+    "quantity": 16
+  }
+}

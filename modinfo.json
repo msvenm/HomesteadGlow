@@ -1,0 +1,15 @@
+{
+  "type": "code",
+  "modid": "homesteadglow",
+  "name": "HomesteadGlow - Decorative Lights",
+  "version": "0.4.2",
+  "authors": [
+    "HomesteadGlow"
+  ],
+  "description": "Decorate trees, roofs, ceilings, edges, fences, windows and door frames with configurable animated lights. Standalone, no block replacements.",
+  "dependencies": {
+    "game": "1.22.7"
+  },
+  "requiredOnClient": true,
+  "requiredOnServer": true
+}

@@ -1,0 +1,5 @@
+<Project>
+  <PropertyGroup>
+    <VintageStoryPath Condition="'$(VintageStoryPath)' == ''">$(VINTAGE_STORY_PATH)</VintageStoryPath>
+  </PropertyGroup>
+</Project>

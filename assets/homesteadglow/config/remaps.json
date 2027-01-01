@@ -1,0 +1,11 @@
+{
+  "homesteadglow:v0.3.15-rename": [
+    "/iir remapq homesteadglow:treelight boughglimmer:treelight force",
+    "/iir remapq homesteadglow:rooflight boughglimmer:rooflight force",
+    "/iir remapq homesteadglow:framelight boughglimmer:framelight force",
+    "/iir remapq homesteadglow:fencelight boughglimmer:fencelight force",
+    "/iir remapq homesteadglow:ceilinglight boughglimmer:ceilinglight force",
+    "/iir remapq homesteadglow:hanginglight boughglimmer:hanginglight force",
+    "/iir remapq homesteadglow:stringlight boughglimmer:stringlight force"
+  ]
+}

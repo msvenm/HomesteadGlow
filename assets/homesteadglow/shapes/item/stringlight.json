@@ -1,0 +1,234 @@
+{
+  "textureWidth": 16,
+  "textureHeight": 16,
+  "textures": {
+    "light": "homesteadglow:item/hanginglight"
+  },
+  "elements": [
+    {
+      "name": "bulb--1",
+      "from": [
+        2.0,
+        4,
+        5.5
+      ],
+      "to": [
+        7.0,
+        10,
+        10.5
+      ],
+      "faces": {
+        "north": {
+          "texture": "#light",
+          "uv": [
+            0,
+            0,
+            6,
+            6
+          ],
+          "enabled": true
+        },
+        "east": {
+          "texture": "#light",
+          "uv": [
+            0,
+            0,
+            6,
+            6
+          ],
+          "enabled": true
+        },
+        "south": {
+          "texture": "#light",
+          "uv": [
+            0,
+            0,
+            6,
+            6
+          ],
+          "enabled": true
+        },
+        "west": {
+          "texture": "#light",
+          "uv": [
+            0,
+            0,
+            6,
+            6
+          ],
+          "enabled": true
+        },
+        "up": {
+          "texture": "#light",
+          "uv": [
+            0,
+            0,
+            6,
+            6
+          ],
+          "enabled": true
+        },
+        "down": {
+          "texture": "#light",
+          "uv": [
+            0,
+            0,
+            6,
+            6
+          ],
+          "enabled": true
+        }
+      }
+    },
+    {
+      "name": "bulb-1",
+      "from": [
+        9.0,
+        4,
+        5.5
+      ],
+      "to": [
+        14.0,
+        10,
+        10.5
+      ],
+      "faces": {
+        "north": {
+          "texture": "#light",
+          "uv": [
+            0,
+            0,
+            6,
+            6
+          ],
+          "enabled": true
+        },
+        "east": {
+          "texture": "#light",
+          "uv": [
+            0,
+            0,
+            6,
+            6
+          ],
+          "enabled": true
+        },
+        "south": {
+          "texture": "#light",
+          "uv": [
+            0,
+            0,
+            6,
+            6
+          ],
+          "enabled": true
+        },
+        "west": {
+          "texture": "#light",
+          "uv": [
+            0,
+            0,
+            6,
+            6
+          ],
+          "enabled": true
+        },
+        "up": {
+          "texture": "#light",
+          "uv": [
+            0,
+            0,
+            6,
+            6
+          ],
+          "enabled": true
+        },
+        "down": {
+          "texture": "#light",
+          "uv": [
+            0,
+            0,
+            6,
+            6
+          ],
+          "enabled": true
+        }
+      }
+    },
+    {
+      "name": "wire",
+      "from": [
+        2,
+        10,
+        7.5
+      ],
+      "to": [
+        14,
+        11,
+        8.5
+      ],
+      "faces": {
+        "north": {
+          "texture": "#light",
+          "uv": [
+            8,
+            0,
+            12,
+            3
+          ],
+          "enabled": true
+        },
+        "east": {
+          "texture": "#light",
+          "uv": [
+            8,
+            0,
+            12,
+            3
+          ],
+          "enabled": true
+        },
+        "south": {
+          "texture": "#light",
+          "uv": [
+            8,
+            0,
+            12,
+            3
+          ],
+          "enabled": true
+        },
+        "west": {
+          "texture": "#light",
+          "uv": [
+            8,
+            0,
+            12,
+            3
+          ],
+          "enabled": true
+        },
+        "up": {
+          "texture": "#light",
+          "uv": [
+            8,
+            0,
+            12,
+            3
+          ],
+          "enabled": true
+        },
+        "down": {
+          "texture": "#light",
+          "uv": [
+            8,
+            0,
+            12,
+            3
+          ],
+          "enabled": true
+        }
+      }
+    }
+  ]
+}

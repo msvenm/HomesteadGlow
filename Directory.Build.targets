@@ -1,0 +1,9 @@
+<Project>
+  <Target Name="CheckVintageStoryInstallation" BeforeTargets="ResolveAssemblyReferences">
+    <Error Condition="'$(VintageStoryPath)' == ''" Text="Set VINTAGE_STORY_PATH to your Vintage Story installation or pass -p:VintageStoryPath=/path/to/game." />
+    <Error Condition="!Exists('$(VintageStoryPath)/VintagestoryAPI.dll')" Text="VintagestoryAPI.dll missing from $(VintageStoryPath). Use the game installation directory." />
+    <Error Condition="!Exists('$(VintageStoryPath)/VintagestoryLib.dll')" Text="VintagestoryLib.dll missing from $(VintageStoryPath)." />
+    <Error Condition="!Exists('$(VintageStoryPath)/Lib/protobuf-net.dll')" Text="Lib/protobuf-net.dll missing from $(VintageStoryPath)." />
+    <Error Condition="!Exists('$(VintageStoryPath)/Lib/Newtonsoft.Json.dll')" Text="Lib/Newtonsoft.Json.dll missing from $(VintageStoryPath)." />
+  </Target>
+</Project>

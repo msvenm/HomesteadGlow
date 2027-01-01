@@ -1,0 +1,1 @@
+{"type":"code","modid":"homesteadglowprobe","name":"HomesteadGlow Test","version":"0.4.2","side":"Server","requiredOnClient":false,"dependencies":{"game":"1.22.7","homesteadglow":"0.4.2"}}

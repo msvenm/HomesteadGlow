@@ -1,0 +1,9 @@
+* text=auto
+*.cs text eol=lf
+*.csproj text eol=lf
+*.json text eol=lf
+*.py text eol=lf
+*.md text eol=lf
+*.vsh text eol=lf
+*.fsh text eol=lf
+*.png binary

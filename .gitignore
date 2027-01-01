@@ -1,0 +1,40 @@
+# Build and packaging output
+[Bb]in/
+[Oo]bj/
+dist/
+artifacts/
+verification/results/
+*.dll
+*.pdb
+*.exe
+*.zip
+*.nupkg
+*.snupkg
+*.cache
+
+# Local tooling
+.vs/
+.idea/
+.vscode/
+*.user
+*.suo
+__pycache__/
+.venv/
+.env
+.env.*
+.DS_Store
+Thumbs.db
+
+# Local game installation, configuration, logs and saves
+Vintagestory/
+VintagestoryData/
+builddeps/
+Saves/
+Mods/
+ModConfig/
+Logs/
+*.log
+*.db
+*.db-shm
+*.db-wal
+*.vcdbs
